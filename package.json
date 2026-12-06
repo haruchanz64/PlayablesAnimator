@@ -1,11 +1,11 @@
 {
-  "name":  "com.haruchanz64.playables-animator",
-  "version":  "1.0.1",
-  "displayName":  "Playables",
-  "description":  "Code-driven 2D and 3D Unity animation controller built on the Playables API without AnimatorController state graphs, with cross-fades, masked layers, and a UI Toolkit debugger.",
-  "unity":  "6000.0",
-  "license":  "MIT",
-  "keywords":  [
+  "name": "com.haruchanz64.playables-animator",
+  "version": "1.0.1",
+  "displayName": "Playables",
+  "description": "Code-driven 2D and 3D Unity animation controller built on the Playables API without AnimatorController state graphs, with cross-fades, masked layers, and a UI Toolkit debugger.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
           "animation",
           "playables",
           "animator",
@@ -15,20 +15,20 @@
           "ui-toolkit",
           "unity-tool"
         ],
-  "author":  {
-          "name":  "haruchanz64",
-          "url":  "https://haruchanz64.github.io"
-        },
-  "samples":  [
+  "author": {
+         "name": "haruchanz64",
+         "url": "https://haruchanz64.github.io"
+       },
+  "samples": [
           {
-            "displayName":  "Sample Scene",
-            "description":  "Ready-to-play SampleScene with CustomAnimController cross-fading procedural AnimationClips without an AnimatorController.",
-            "path":  "Samples~/SampleScene"
+            "displayName": "Sample Scene",
+            "description": "Ready-to-play SampleScene with CustomAnimController cross-fading procedural AnimationClips without an AnimatorController.",
+            "path": "Samples~/SampleScene"
           },
           {
-            "displayName":  "Playables",
-            "description":  "Code-driven 2D and 3D Unity animation controller built on the Playables API without AnimatorController state graphs, with cross-fades, masked layers, and a UI Toolkit debugger.",
-            "path":  "Samples~/QuickStart"
+            "displayName": "QuickStart Scripts",
+            "description": "Sample 2D and 3D layered code-driven animator controller scripts.",
+            "path": "Samples~/QuickStart"
           }
         ]
 }
