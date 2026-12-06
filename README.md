@@ -1,4 +1,4 @@
-# unity-playables-animator
+# PlayablesAnimator
 
 Code-driven 2D and 3D animation controller for Unity built directly on the `Playables` API. It plays 2D Sprite `AnimationClip` assets and 3D skeletal rigs on a standard `Animator` component without requiring an `AnimatorController` state graph.
 
@@ -26,7 +26,7 @@ Code-driven 2D and 3D animation controller for Unity built directly on the `Play
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/unity-playables-animator.git
+https://github.com/haruchanz64/PlayablesAnimator.git
 ```
 
 ### Local package
@@ -36,7 +36,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.playables-animator": "file:../Plugins/unity-playables-animator"
+    "com.haruchanz64.playables-animator": "file:../Plugins/PlayablesAnimator"
   }
 }
 ```

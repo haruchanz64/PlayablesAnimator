@@ -1,7 +1,7 @@
 {
   "name": "com.haruchanz64.playables-animator",
   "version": "1.0.1",
-  "displayName": "Playables",
+  "displayName": "PlayablesAnimator",
   "description": "Code-driven 2D and 3D Unity animation controller built on the Playables API without AnimatorController state graphs, with cross-fades, masked layers, and a UI Toolkit debugger.",
   "unity": "6000.0",
   "license": "MIT",
