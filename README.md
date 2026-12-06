@@ -36,7 +36,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.playables": "file:../Plugins/unity-playables-animator"
+    "com.haruchanz64.playables-animator": "file:../Plugins/unity-playables-animator"
   }
 }
 ```

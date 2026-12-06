@@ -96,7 +96,7 @@ namespace Playables.Editor.Inspectors
         /// <param name="target">Visual element receiving the stylesheet.</param>
         internal static void AttachStyles(VisualElement target)
         {
-            const string pkgPath = "Packages/com.haruchanz64.playables/Editor/UI/CustomAnimStyles.uss";
+            const string pkgPath = "Packages/com.haruchanz64.playables-animator/Editor/UI/CustomAnimStyles.uss";
             var sheet = AssetDatabase.LoadAssetAtPath<StyleSheet>(pkgPath);
             if (sheet == null)
             {
