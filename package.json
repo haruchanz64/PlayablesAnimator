@@ -22,13 +22,8 @@
   "samples": [
           {
             "displayName": "Sample Scene",
-            "description": "Ready-to-play SampleScene with CustomAnimController cross-fading procedural AnimationClips without an AnimatorController.",
+            "description": "Ready-to-play SampleScene with CustomAnimController cross-fading procedural clips plus bundled 2D and 3D layered animator scripts.",
             "path": "Samples~/SampleScene"
-          },
-          {
-            "displayName": "QuickStart Scripts",
-            "description": "Sample 2D and 3D layered code-driven animator controller scripts.",
-            "path": "Samples~/QuickStart"
           }
         ]
 }
