@@ -27,7 +27,7 @@ namespace Playables.Editor.UI
         /// <summary>
         /// Opens or focuses the live Animation Debugger window from the Unity Tools menu.
         /// </summary>
-        [MenuItem("Tools/Playables/Animation Debugger", false, 110)]
+        [MenuItem("Tools/Playables Animator/Animation Debugger", false, 110)]
         public static void ShowWindow()
         {
             var window = GetWindow<AnimDebuggerWindow>("Anim Debugger");

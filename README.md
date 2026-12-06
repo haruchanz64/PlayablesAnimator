@@ -10,7 +10,7 @@ Code-driven 2D and 3D animation controller for Unity built directly on the `Play
 - **Priority locks and normalized-time events (`AnimPlayRequest`, `AnimClipEvent`):** Keep lower-priority clips from interrupting higher-priority actions until a non-looping clip finishes, and invoke C# callbacks when playback crosses `[0, 1]` clip markers (including across loop wrap-arounds).
 - **Keyed clip sets (`AnimSetAsset`):** Optional `ScriptableObject` mapping case-sensitive string keys to clips, default fade times, speeds, layers, priorities, and optional `nextKeyOnComplete` chaining via `PlayByKey`.
 - **Optional code state machine (`AnimStateMachine`):** Register named `AnimStateDefinition` entries, prioritized `IAnimTransitionRule` predicates, `"*"` any-state rules, enter/exit hooks, and automatic return states on clip completion.
-- **UI Toolkit inspection and debugging:** Ships with `CustomAnimInspector` and `AnimDebuggerWindow` (`Tools > Playables > Animation Debugger`) showing live layer progress bars, cross-fade weights, recent clip history, and manual test playback controls.
+- **UI Toolkit inspection and debugging:** Ships with `CustomAnimInspector` and `AnimDebuggerWindow` (`Tools > Playables Animator > Animation Debugger`) showing live layer progress bars, cross-fade weights, recent clip history, and manual test playback controls.
 
 ## Requirements
 
@@ -47,7 +47,7 @@ Add the package path to `Packages/manifest.json`:
 2. *(Optional)* Configure additional entries in the **Layers** list on `CustomAnimController` (for example, layer `1` with an upper-body `AvatarMask` and `defaultWeight = 0`).
 3. *(Optional)* Create a keyed clip library via **Assets > Create > Playables > Animation Set**, populate its `entries` list, assign it to `Animation Set` on `CustomAnimController`, and set `Initial Key` to play a starting clip automatically on `OnEnable`.
 4. Drive clips from your gameplay scripts using `CustomAnimController.Play(...)`, `CustomAnimController.PlayByKey(...)`, or an `AnimStateMachine`.
-5. Enter Play Mode and open **Tools > Playables > Animation Debugger** (or click **Open Animation Debugger** in the `CustomAnimController` Inspector) to monitor layer progress, cross-fade weights, and clip history, or trigger manual test clips.
+5. Enter Play Mode and open **Tools > Playables Animator > Animation Debugger** (or click **Open Animation Debugger** in the `CustomAnimController` Inspector) to monitor layer progress, cross-fade weights, and clip history, or trigger manual test clips.
 
 ## Core concepts
 
