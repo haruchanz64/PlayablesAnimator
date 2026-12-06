@@ -26,7 +26,7 @@ Code-driven 2D and 3D animation controller for Unity built directly on the `Play
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/Playables.git
+https://github.com/haruchanz64/unity-playables-animator.git
 ```
 
 ### Local package
@@ -36,7 +36,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.playables": "file:../Plugins/Playables"
+    "com.haruchanz64.playables": "file:../Plugins/unity-playables-animator"
   }
 }
 ```
