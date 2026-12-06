@@ -9,6 +9,7 @@ namespace Playables.Samples.SampleScene
     /// Creates procedural <see cref="AnimationClip"/> assets at runtime and cross-fades between them
     /// through <see cref="CustomAnimController"/> with zero AnimatorController graph required.
     /// </summary>
+    [ExecuteAlways]
     [RequireComponent(typeof(CustomAnimController))]
     public sealed class PlayablesSampleSceneController : MonoBehaviour
     {
@@ -17,10 +18,16 @@ namespace Playables.Samples.SampleScene
         private AnimationClip _hopClip;
         private string _activeState = "Idle";
 
+        private void OnEnable()
+        {
+            ApplyActiveRenderPipelineDefaultMaterial();
+        }
+
         private void Awake()
         {
-            _anim = GetComponent<CustomAnimController>();
             ApplyActiveRenderPipelineDefaultMaterial();
+            if (!Application.isPlaying) return;
+            _anim = GetComponent<CustomAnimController>();
 
             _idleClip = BuildBobClip("Procedural_Idle", amplitude: 0.15f, duration: 1.6f);
             _hopClip = BuildBobClip("Procedural_Hop", amplitude: 0.9f, duration: 0.6f);
@@ -28,11 +35,13 @@ namespace Playables.Samples.SampleScene
 
         private void Start()
         {
+            if (!Application.isPlaying) return;
             PlayIdle();
         }
 
         private void OnDestroy()
         {
+            if (!Application.isPlaying) return;
             if (_idleClip != null) Destroy(_idleClip);
             if (_hopClip != null) Destroy(_hopClip);
         }
@@ -78,6 +87,7 @@ namespace Playables.Samples.SampleScene
 
         private void OnGUI()
         {
+            if (!Application.isPlaying || _anim == null) return;
             GUILayout.BeginArea(new Rect(16f, 16f, 340f, 135f), "Playables Sample Scene", GUI.skin.window);
             GUILayout.Label($"Active State: {_activeState}");
             GUILayout.Space(6f);
@@ -92,11 +102,14 @@ namespace Playables.Samples.SampleScene
 
         private static void ApplyActiveRenderPipelineDefaultMaterial()
         {
-            var rp = GraphicsSettings.defaultRenderPipeline;
+            var rp = GraphicsSettings.currentRenderPipeline ?? GraphicsSettings.defaultRenderPipeline;
             if (rp == null || rp.defaultMaterial == null) return;
             foreach (var renderer in FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None))
             {
-                if (renderer.sharedMaterial == null || renderer.sharedMaterial.name == "Default-Material")
+                if (renderer.sharedMaterial == null ||
+                    renderer.sharedMaterial.name == "Default-Material" ||
+                    renderer.sharedMaterial.shader == null ||
+                    renderer.sharedMaterial.shader.name == "Hidden/InternalErrorShader")
                 {
                     renderer.sharedMaterial = rp.defaultMaterial;
                 }
