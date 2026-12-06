@@ -1,4 +1,4 @@
-# Playables
+# unity-playables-animator
 
 Code-driven 2D and 3D animation controller for Unity built directly on the `Playables` API. It plays 2D Sprite `AnimationClip` assets and 3D skeletal rigs on a standard `Animator` component without requiring an `AnimatorController` state graph.
 
