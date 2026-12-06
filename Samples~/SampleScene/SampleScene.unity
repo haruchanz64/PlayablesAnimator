@@ -255,6 +255,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c99a69c24d045f469488b23659563bd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  animationSet: {fileID: 11400000, guid: d1000011000040008000000000000011, type: 2}
 --- !u!114 &300006
 MonoBehaviour:
   m_ObjectHideFlags: 0
