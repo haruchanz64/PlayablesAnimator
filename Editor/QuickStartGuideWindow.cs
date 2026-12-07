@@ -35,7 +35,6 @@ namespace Playables.Editor
             }
         }
 
-        [MenuItem("Tools/Playables Animator/Quick Start Guide", false, 111)]
         public static void OpenWindow()
         {
             var window = GetWindow<QuickStartGuideWindow>(true, "Playables Animator — Quick Start");
